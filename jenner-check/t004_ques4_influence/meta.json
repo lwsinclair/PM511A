@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_ques4_influence",
+  "source_file": "Programs/ques4_inf.sas",
+  "source_blob_sha": "61b7a8afda8bd04c9a1a546e78a2a08c1801a490",
+  "source_commit": "86b93c5aaa40880907da82583b67ae31b3680b3e",
+  "tier": "real_data",
+  "notes": "Question 4 influence diagnostics: adjusted SBP regression with OUTPUT of studentized & jackknife residuals, leverage, Cook's D and DFFITS, then PROC SORT + PROC PRINT(obs=5) listing the most influential points by each statistic. Trimmed to the first (untransformed-SBP) half of the original program to keep one clear technique per bundle. Hardcoded Z:\\ libname replaced by a 91-row sample of the project's own NHANES final_100, supplied via autoexec.sas."
+}

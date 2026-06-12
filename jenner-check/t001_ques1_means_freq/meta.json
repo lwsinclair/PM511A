@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_ques1_means_freq",
+  "source_file": "Programs/final_project_ques1.sas",
+  "source_blob_sha": "dd828f1da19d466a63f1ba5a5ab97473af83ab70",
+  "source_commit": "86b93c5aaa40880907da82583b67ae31b3680b3e",
+  "tier": "real_data",
+  "notes": "Question 1 descriptive analysis: rename/BMI DATA step + PROC CONTENTS + PROC MEANS (n mean std nmiss) + PROC FREQ (categorical tables with missing). Hardcoded Z:\\ libname replaced by a 91-row sample of the project's own NHANES final_100 dataset, supplied via autoexec.sas. Analysis logic unchanged."
+}

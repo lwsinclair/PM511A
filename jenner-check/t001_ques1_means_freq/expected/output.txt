@@ -1,0 +1,110 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: SBP_rn
+Observations:  91
+Variables:     18
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  ------------------------
+  1  age        Num      8          age
+  2  bmi        Num      8          Body Mass Index (kg/m^2)
+  3  cadm       Num      8          cadm
+  4  chol_tot   Num      8          CHOL_TOT
+  5  hdl        Num      8          hdl
+  6  height     Num      8          height
+  7  home       Num      8          home
+  8  id         Num      8          id
+  9  income     Num      8          INCOME
+ 10  lead       Num      8          lead
+ 11  nsmokers   Num      8          nsmokers
+ 12  pratio     Num      8          pratio
+ 13  race       Num      8          race
+ 14  rooms      Num      8          ROOMS
+ 15  sbp        Num      8          sbp
+ 16  sex        Num      8          sex
+ 17  smk        Num      8          smk
+ 18  weight     Num      8          weight
+
+-------------------------------------------------------------------------------
+
+                        Table 1 Descriptive Statistics: Continuous Variables (Mean, SD, Missing)                        
+
+                                                  The MEANS Procedure
+
+ Variable                        N           Mean     Std Dev   N Miss
+ ---------------------------------------------------------------------
+ sbp                            91         119.65       19.76        0
+ lead                           91           1.06        1.08        0
+ cadm                           91           0.35        0.47        0
+ age                            91          34.04       22.29        0
+ height                         91         162.15       13.35        0
+ weight                         91          70.69       22.56        0
+ Body Mass Index (kg/m^2)       91          26.43        6.44        0
+ ROOMS                          91           5.53        1.78        0
+ pratio                         89           2.18        1.39        2
+ CHOL_TOT                       90         177.97       39.28        1
+ hdl                            90          54.99       16.56        1
+ ---------------------------------------------------------------------
+
+                         Table 1 Descriptive Statistics: Categorical Variables (N, %, Missing)                          
+
+                                                   The FREQ Procedure
+
+                                 Cumulative    Cumulative
+sex    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+1             42     46.15           42        46.15
+2             49     53.85           91       100.00
+
+                                  Cumulative    Cumulative
+race    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+1              19     20.88           19        20.88
+2               7      7.69           26        28.57
+3              34     37.36           60        65.93
+4              21     23.08           81        89.01
+6               6      6.59           87        95.60
+7               4      4.40           91       100.00
+
+                                  Cumulative    Cumulative
+home    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------
+1              50     54.95           50        54.95
+2              41     45.05           91       100.00
+
+                                    Cumulative    Cumulative
+INCOME    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+1                 1      1.10            1         1.10
+10                4      4.40            5         5.49
+12                1      1.10            6         6.59
+13                1      1.10            7         7.69
+14                9      9.89           16        17.58
+15               11     12.09           27        29.67
+2                 3      3.30           30        32.97
+3                 6      6.59           36        39.56
+4                 6      6.59           42        46.15
+5                 4      4.40           46        50.55
+6                15     16.48           61        67.03
+7                17     18.68           78        85.71
+8                 7      7.69           85        93.41
+9                 6      6.59           91       100.00
+
+                                 Cumulative    Cumulative
+smk    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------
+              19     20.88           19        20.88
+1             15     16.48           34        37.36
+2             57     62.64           91       100.00
+
+                                      Cumulative    Cumulative
+nsmokers    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+0                  68     74.73           68        74.73
+1                  17     18.68           85        93.41
+2                   3      3.30           88        96.70
+3                   3      3.30           91       100.00

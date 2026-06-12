@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_ques4_diag_resid",
+  "source_file": "Programs/ques4_diag1.sas",
+  "source_blob_sha": "ad600898143d526120531298fb0652df1e8ba14b",
+  "source_commit": "86b93c5aaa40880907da82583b67ae31b3680b3e",
+  "tier": "real_data",
+  "notes": "Question 4 model diagnostics: adjusted SBP regression requesting VIF/TOL collinearity diagnostics, plus a residual-vs-predicted scatter (PROC SGPLOT) and a normal Q-Q plot of residuals with normality tests (PROC UNIVARIATE). Trimmed to the first (untransformed-SBP) diagnostic block to keep one clear technique per bundle. Hardcoded Z:\\ libname replaced by a 91-row sample of the project's own NHANES final_100, supplied via autoexec.sas."
+}

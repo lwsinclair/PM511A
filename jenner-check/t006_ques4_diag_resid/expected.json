@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T18:49:41.354619Z",
+  "_captured_run_id": "r_019ebd290fd57cd0a50b09d8634578a7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC REG: processed 1 job(s) in batch",
+    "NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg",
+    "NOTE: PROC UNIVARIATE"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

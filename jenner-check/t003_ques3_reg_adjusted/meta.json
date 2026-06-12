@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_ques3_reg_adjusted",
+  "source_file": "Programs/final_project_ques3.sas",
+  "source_blob_sha": "5e3fa10937cf603b595c28cf61b0b513c5406706",
+  "source_commit": "86b93c5aaa40880907da82583b67ae31b3680b3e",
+  "tier": "real_data",
+  "notes": "Question 3 adjusted multiple regression of SBP on lead + age + sex + race dummies + BMI + housing + smoking + cholesterol, with CLB confidence limits and a residual/predicted OUTPUT dataset. Hardcoded Z:\\ libname replaced by a 91-row sample of the project's own NHANES final_100, supplied via autoexec.sas. Model unchanged."
+}

@@ -1,0 +1,107 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: SBP                                                 
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  12     21854.43116   1821.20260     10.81    <.0001
+Error                  77     12971.39106    168.45962                    
+Corrected Total        89     34825.82222                                 
+
+Root MSE          12.97920    R-Square            0.6275
+Dependent Mean     119.84444    Adj R-Sq            0.5695
+Coeff Var         10.83004
+
+                                        Parameter Estimates                                        
+
+Variable           DF   Estimate  Standard Error   t Value  Pr > |t|  Tolerance  Variance Inflation
+-----------  --------  ---------  --------------  --------  --------  ---------  ------------------
+Intercept           1  104.44965         8.54243     12.23    <.0001          .                   .
+lead                1    2.38912         1.51101      1.58    0.1179    0.71156             1.40535
+age                 1    0.64138         0.07398      8.67    <.0001    0.69169             1.44573
+male                1    0.43700         3.11999      0.14    0.8890    0.77258             1.29437
+race_mexam          1   -5.31868         3.97813     -1.34    0.1852    0.73922             1.35277
+race_othhis         1   -8.60235         5.68950     -1.51    0.1346    0.80615             1.24047
+race_black          1   -0.92442         3.80225     -0.24    0.8086    0.72375             1.38169
+race_asian          1   -8.24613         6.00504     -1.37    0.1737    0.83421             1.19874
+race_other          1   -5.66821         7.09812     -0.80    0.4270    0.87477             1.14316
+bmi                 1    0.14676         0.25073      0.59    0.5600    0.72637             1.37670
+home_rent           1   -2.14411         2.96879     -0.72    0.4723    0.86010             1.16266
+home_other          1    0.00000         0.00000      0.55    0.5866          .                   .
+smk_yes             1    3.49006         3.98126      0.88    0.3834    0.85024             1.17613
+chol_tot            1   -0.05645         0.04228     -1.34    0.1857    0.68610             1.45752
+
+                                                  QQ Plot of Residuals                                                  
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  resid  (Residual)
+
+                                                        Moments
+
+N                                 90    Sum Weights                       90
+Mean                       -0.000000    Sum Observations           -0.000003
+Std Deviation              12.072529    Variance                  145.745967
+Skewness                    0.922083    Kurtosis                    3.608270
+Uncorrected SS          12971.391046    Corrected SS            12971.391046
+Coeff Variation       -36217588571.481499    Std Error Mean              1.272556
+
+          Basic Statistical Measures           
+
+Location              Variability              
+--------  ----------  -------------  ----------
+Mean       -0.000000  Std Deviation   12.072529
+Median      0.691028  Variance       145.745967
+Mode      -24.062945  Range           75.929301
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      -24.062945
+1%          -24.062945
+5%          -19.785875
+10%         -14.610043
+25% Q1       -6.804978
+50% Median    0.691028
+75% Q3        6.399678
+90%          12.579451
+95%          16.115363
+99%          51.866356
+100% Max     51.866356
+
+          Extreme Observations           
+
+Lowest                Highest            
+--------  ----------  --------  ---------
+Value     -24.062945  Value     16.115363
+Value     -23.175788  Value     17.093576
+Value     -21.759832  Value     19.988585
+Value     -20.483258  Value     38.805203
+Value     -19.785875  Value     51.866356
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.933953344  0.000194242
+Kolmogorov-Smirnov  0.098584697  0.324423174
+Anderson-Darling    0.890633686      0.01
+Cramer-von Mises    0.112057384  0.529836565
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         -0.000000026         1
+Sign                        2  0.751829772
+Signed Rank              -101  0.838981672
+

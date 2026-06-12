@@ -1,0 +1,42 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA final_100
+
+NOTE: Processing inline DATALINES (91 lines)
+
+NOTE: Read 91 rows from DATALINES.
+NOTE: Wrote final_100 (91 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA SBP_data
+
+
+NOTE: Read 91 rows from final_100.
+NOTE: Wrote SBP_data (91 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA SBP_rn
+
+
+NOTE: Read 91 rows from SBP_data.
+NOTE: Wrote SBP_rn (91 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=SBP_rn
+
+NOTE: PROC CONTENTS completed: 91 observations, 18 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_sex.spec.json
+NOTE: ODS plot written: freq_race.spec.json
+NOTE: ODS plot written: freq_home.spec.json
+NOTE: ODS plot written: freq_income.spec.json
+NOTE: ODS plot written: freq_smk.spec.json
+NOTE: ODS plot written: freq_nsmokers.spec.json
+NOTE: PROC FREQ statement used.

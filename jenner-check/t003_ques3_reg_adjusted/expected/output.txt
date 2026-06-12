@@ -1,0 +1,75 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: SBP_enc
+Observations:  91
+Variables:     27
+
+Variables (in alphabetical order):
+
+  #  Variable     Type    Len  Format  Label
+---  -----------  ----  -----  ------  ------------------------
+  1  age           Num      8          age
+  2  bmi           Num      8          Body Mass Index (kg/m^2)
+  3  cadm          Num      8          cadm
+  4  chol_tot      Num      8          CHOL_TOT
+  5  hdl           Num      8          hdl
+  6  height        Num      8          height
+  7  home          Num      8          home
+  8  home_other    Num      8          Other Housing
+  9  home_rent     Num      8          Rented
+ 10  id            Num      8          id
+ 11  income        Num      8          INCOME
+ 12  lead          Num      8          lead
+ 13  male          Num      8          Male
+ 14  nsmokers      Num      8          nsmokers
+ 15  pratio        Num      8          pratio
+ 16  race          Num      8          race
+ 17  race_asian    Num      8          Non-Hispanic Asian
+ 18  race_black    Num      8          Non-Hispanic Black
+ 19  race_mexam    Num      8          Mexican American
+ 20  race_other    Num      8          Other Race
+ 21  race_othhis   Num      8          Other Hispanic
+ 22  rooms         Num      8          ROOMS
+ 23  sbp           Num      8          sbp
+ 24  sex           Num      8          sex
+ 25  smk           Num      8          smk
+ 26  smk_yes       Num      8          Smoker (Yes)
+ 27  weight        Num      8          weight
+
+-------------------------------------------------------------------------------
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: SBP                                                 
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  12     21854.43116   1821.20260     10.81    <.0001
+Error                  77     12971.39106    168.45962                    
+Corrected Total        89     34825.82222                                 
+
+Root MSE          12.97920    R-Square            0.6275
+Dependent Mean     119.84444    Adj R-Sq            0.5695
+Coeff Var         10.83004
+
+                                               Parameter Estimates                                                
+
+Variable           DF   Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits  95% Confidence Limits
+-----------  --------  ---------  --------------  --------  --------  ---------------------  ---------------------
+Intercept           1  104.44965         8.54243     12.23    <.0001               87.43951              121.45980
+lead                1    2.38912         1.51101      1.58    0.1179               -0.61968                5.39792
+age                 1    0.64138         0.07398      8.67    <.0001                0.49407                0.78869
+male                1    0.43700         3.11999      0.14    0.8890               -5.77569                6.64969
+race_mexam          1   -5.31868         3.97813     -1.34    0.1852              -13.24014                2.60278
+race_othhis         1   -8.60235         5.68950     -1.51    0.1346              -19.93159                2.72688
+race_black          1   -0.92442         3.80225     -0.24    0.8086               -8.49567                6.64683
+race_asian          1   -8.24613         6.00504     -1.37    0.1737              -20.20370                3.71144
+race_other          1   -5.66821         7.09812     -0.80    0.4270              -19.80236                8.46594
+bmi                 1    0.14676         0.25073      0.59    0.5600               -0.35252                0.64603
+home_rent           1   -2.14411         2.96879     -0.72    0.4723               -8.05573                3.76751
+home_other          1    0.00000         0.00000      0.55    0.5866               -0.00000                0.00000
+smk_yes             1    3.49006         3.98126      0.88    0.3834               -4.43765               11.41777
+chol_tot            1   -0.05645         0.04228     -1.34    0.1857               -0.14064                0.02774
+

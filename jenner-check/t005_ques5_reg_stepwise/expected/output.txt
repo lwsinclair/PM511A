@@ -1,0 +1,27 @@
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: SBP                                                 
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1     20041.06666  20041.06666    118.22    <.0001
+Error                  86     14578.52425    169.51772                    
+Corrected Total        87     34619.59091                                 
+
+Root MSE          13.01990    R-Square            0.5789
+Dependent Mean     120.06818    Adj R-Sq            0.5740
+Coeff Var         10.84375
+
+                       Parameter Estimates                       
+
+Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------  --------------  --------  --------
+Intercept         1  96.42024         2.58003     37.37    <.0001
+age               1   0.68029         0.06257     10.87    <.0001
+
+       Summary of Stepwise Selection Selection        
+
+    Step  Variable Entered/Removed  Variable    Pr > F
+--------  ------------------------  --------  --------
+       1  Entered                   age         <.0001
+

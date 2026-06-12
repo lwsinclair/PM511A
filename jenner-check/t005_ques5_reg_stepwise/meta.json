@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_ques5_reg_stepwise",
+  "source_file": "Programs/final_project_ques5.sas",
+  "source_blob_sha": "6776236e5ec8627d9596924e6c9ee1bf8029c52f",
+  "source_commit": "86b93c5aaa40880907da82583b67ae31b3680b3e",
+  "tier": "real_data",
+  "notes": "Question 5 prediction model: stepwise variable selection (SLENTRY=0.05, SLSTAY=0.05) over the full candidate set including a binary income recode, producing the Summary of Stepwise Selection. Hardcoded Z:\\ libname replaced by a 91-row sample of the project's own NHANES final_100, supplied via autoexec.sas. Recode and selection unchanged."
+}
